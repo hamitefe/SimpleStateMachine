@@ -1,0 +1,13 @@
+﻿{
+  "name": "me.hamitefe.state-machine",
+  "version": "1.0.0",
+  "displayName": "State Machine",
+  "description": "Simple generic state machine",
+  "unity": "6000.6",
+  "unityRelease": "3f1",
+  "keywords": ["state", "behavior", "machine"],
+  "author": {
+    "name": "Abdulhamit Efe",
+    "url": "https://github.com/hamitefe/"
+  }
+}
